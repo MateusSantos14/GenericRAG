@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+
+streamlit
+requests
+
+langchain
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+chromadb
+sentence-transformers
+pytesseract
+pdf2image
+Pillow
+python-dotenv

@@ -1,0 +1,1 @@
+sudo dnf install tesseract tesseract-langpack-por tesseract-langpack-eng

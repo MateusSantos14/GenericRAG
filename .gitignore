@@ -1,0 +1,11 @@
+.env
+vector_db/
+data/
+to_process/
+.venv
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+*.log
